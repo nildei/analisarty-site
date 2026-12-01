@@ -631,4 +631,62 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "google-ads-ia-figuras-publicas-anuncios-pequenas-empresas",
+    title: "Google Ads deixa claro: anúncio com IA imitando figura pública é proibido, mesmo com aviso",
+    metaDescription:
+      "O Google esclareceu em novembro de 2026 que anúncios com IA imitando figuras públicas são proibidos. Veja o que isso significa para pequenas empresas.",
+    excerpt:
+      "Em novembro de 2026, o Google Ads esclareceu uma regra sobre IA e figuras públicas. Veja o que foi noticiado e como revisar os seus anúncios com segurança.",
+    publishedAt: "2026-12-01",
+    keywords: ["google ads", "política de anúncios", "inteligência artificial em anúncios", "tráfego pago", "anúncios pequenas empresas"],
+    relatedServiceIds: ["trafego-pago"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com o Search Engine Roundtable e o PPC Land, o Google publicou em 11 de novembro de 2026 um esclarecimento na política de Práticas Comerciais Inaceitáveis do Google Ads. Segundo essas reportagens, anúncios que usam inteligência artificial para imitar figuras públicas não são permitidos, mesmo que o anúncio informe que o conteúdo foi criado com IA.",
+          "As reportagens também dizem que o Google descreve a mudança como um esclarecimento, que não altera a aplicação da política, e não encontramos data de início de vigência.",
+        ],
+      },
+      {
+        heading: "O que ainda não sabemos",
+        paragraphs: [
+          "Não conseguimos abrir a página oficial do Google com o texto do aviso, então este artigo se baseia no que as reportagens relatam. Antes de tomar qualquer decisão, vale conferir o texto original na Central de Ajuda de Políticas de Publicidade do Google.",
+          "Também não vamos detalhar casos específicos de enforcement, porque não há informações verificadas sobre isso.",
+        ],
+      },
+      {
+        heading: "Por que isso interessa a uma pequena empresa",
+        paragraphs: [
+          "Ferramentas de IA tornaram simples criar imagens, vídeos e vozes. Isso pode levar uma empresa a usar, por exemplo, o rosto ou a voz de um famoso para dar credibilidade a uma oferta, sem autorização.",
+          "Segundo as reportagens, a política de Práticas Comerciais Inaceitáveis é tratada pelo Google como infração grave, que pode levar à suspensão da conta sem aviso prévio. Uma conta suspensa interrompe toda a veiculação, o que pesa para quem depende de anúncios para receber contatos.",
+        ],
+      },
+      {
+        heading: "Como revisar os seus anúncios",
+        paragraphs: [
+          "Confira se alguma imagem, vídeo ou áudio dos seus anúncios imita uma pessoa real conhecida, seja com IA ou com edição. Se houver, a orientação mais segura é substituir o material por conteúdo próprio: fotos da sua equipe, do seu espaço e dos seus produtos ou serviços.",
+          "Se você usa agências ou freelancers para criar peças, peça que informem a origem de cada imagem e voz. Guarde essas informações para o caso de precisar explicar o anúncio ao Google.",
+        ],
+      },
+      {
+        heading: "Boas práticas para anunciar com tranquilidade",
+        paragraphs: [
+          "Leia as políticas de publicidade do Google antes de lançar uma campanha e acompanhe as atualizações publicadas na Central de Ajuda. Anúncios simples, com oferta clara e informações verdadeiras, costumam ser o caminho mais seguro.",
+          "Se quiser apoio para revisar campanhas e criativos, a Analisarty pode ajudar a organizar o tráfego pago de forma responsável.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google Ads Disallows Impersonate Public Figures With AI Even If Disclosed",
+        url: "https://www.seroundtable.com/google-ads-disallows-impersonate-public-figures-ai-42512.html",
+      },
+      {
+        name: "PPC Land: AI labels won't save public figure impersonators from Google Ads suspension",
+        url: "https://ppc.land/ai-labels-wont-save-public-figure-impersonators-from-google-ads-suspension/",
+      },
+    ],
+  },
 ];

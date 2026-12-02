@@ -689,4 +689,66 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "google-pre-anuncia-core-update-dezembro-2026",
+    title: "Google pré-anuncia o core update de dezembro de 2026: como a sua empresa pode se preparar",
+    metaDescription:
+      "O Google avisou com antecedência o core update de dezembro de 2026, sem data definida. Veja o que foi informado e como se preparar sem decisões precipitadas.",
+    excerpt:
+      "Em 24 de novembro de 2026, o Google pré-anunciou um novo core update para dezembro. Entenda o que foi divulgado e o que vale organizar antes de ele começar.",
+    publishedAt: "2026-12-02",
+    keywords: ["core update dezembro 2026", "atualização do google", "seo para pequenas empresas", "search console", "ranking do google"],
+    relatedServiceIds: ["seo-local", "sites"],
+    sections: [
+      {
+        heading: "O que o Google divulgou",
+        paragraphs: [
+          "Segundo o Search Engine Land e o Search Engine Journal, o Google registrou em 24 de novembro de 2026, na Search Status Dashboard, que um core update será liberado em dezembro. De acordo com essas reportagens, é a primeira vez que o Google anuncia um core update com antecedência.",
+          "Ainda segundo as reportagens, não há data de início definida. Um porta-voz do Google disse que o início não é iminente e que o lançamento será comunicado no dia em que começar, como de costume.",
+        ],
+      },
+      {
+        heading: "O que a atualização deve priorizar",
+        paragraphs: [
+          "De acordo com as reportagens, o Google descreveu o foco como a forma de entender e classificar conteúdos relevantes, principalmente para perguntas mais longas e complexas e para resultados personalizados de quem usa a busca com a personalização ativada. A atualização vale para todos os países e idiomas.",
+          "O Google não detalhou, até onde conseguimos verificar, quais tipos de site podem ser mais afetados.",
+        ],
+      },
+      {
+        heading: "Um novo espaço de transparência na Search Central",
+        paragraphs: [
+          "As mesmas reportagens relatam que o Google publicou uma central sobre ranking na Search Central, reunindo informações sobre os sistemas de classificação, prazos de aviso e a Search Status Dashboard. Há também uma área para enviar feedback sobre problemas observados em uma atualização específica.",
+          "O Search Engine Journal e o PPC Land ligam o aviso antecipado a regras de concorrência no Reino Unido, com prazo de conformidade em 17 de dezembro. Para quem atende clientes no Brasil, a consequência prática é só uma: o Google passou a informar mais cedo.",
+        ],
+      },
+      {
+        heading: "Como se preparar sem mexer em tudo",
+        paragraphs: [
+          "Como não há data, o melhor momento para se organizar é agora. Anote as métricas atuais do Search Console, como cliques, impressões e as páginas mais acessadas, para ter uma base de comparação quando o rollout terminar.",
+          "Revise o básico do site: se cada página responde ao que o cliente procura, se serviços, endereço e telefone estão corretos e se o site funciona bem no celular. Para negócios locais, confira também se o Perfil da Empresa no Google está atualizado.",
+        ],
+      },
+      {
+        heading: "O que evitar durante o rollout",
+        paragraphs: [
+          "A orientação do Google para core updates anteriores é esperar o fim do lançamento e pelo menos uma semana depois antes de analisar os dados. Evite reformular o site ou trocar de estratégia no meio da atualização, porque os números ainda estão oscilando.",
+          "Se houver queda após esse período, compare as páginas afetadas com as que aparecem nos primeiros resultados e melhore o conteúdo onde ele for menos claro ou completo. Não há prazo garantido para recuperação.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Land: Google preannounces December 2026 core update",
+        url: "https://searchengineland.com/google-preannounced-the-december-2026-core-update-but-it-is-not-live-or-active-yet-502947",
+      },
+      {
+        name: "Search Engine Journal: Google Announces December 2026 Core Update Ahead Of Rollout",
+        url: "https://www.searchenginejournal.com/google-december-2026-core-update/598760/",
+      },
+      {
+        name: "PPC Land: Google preannounces a December core update as AI Overview links slide down",
+        url: "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/",
+      },
+    ],
+  },
 ];

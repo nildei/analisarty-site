@@ -751,4 +751,66 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "senacon-google-transparencia-anuncios-pequenas-empresas",
+    title: "Senacon manda o Google ampliar a transparência dos anúncios: o que isso significa para quem anuncia",
+    metaDescription:
+      "A Senacon determinou que o Google amplie dados de anúncios no Brasil. Veja o que foi noticiado e como pequenas empresas podem deixar suas campanhas em ordem.",
+    excerpt:
+      "No fim de novembro de 2026, a Senacon deu dez dias ao Google para detalhar alcance e período dos anúncios. Entenda o que foi noticiado e o que revisar nas suas campanhas.",
+    publishedAt: "2026-12-03",
+    keywords: ["google ads brasil", "transparência de anúncios", "senacon google", "tráfego pago", "anúncios pequenas empresas"],
+    relatedServiceIds: ["trafego-pago", "landing-pages"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com a Agência Gov e outros veículos, a Secretaria Nacional do Consumidor (Senacon), do Ministério da Justiça, determinou no fim de novembro de 2026 que o Google amplie as informações exibidas sobre anúncios pagos no Brasil. Segundo as reportagens, a medida é cautelar e faz parte de um processo administrativo.",
+          "As reportagens indicam que o Google tem dez dias, contados a partir da notificação, para fazer os ajustes, sob multa diária de R$ 200 mil em caso de descumprimento. Não encontramos, até agora, a resposta do Google.",
+        ],
+      },
+      {
+        heading: "Quais dados a Senacon pediu",
+        paragraphs: [
+          "Segundo as reportagens, a decisão pede que a plataforma mostre o alcance estimado de cada anúncio, o período em que ele foi veiculado e os endereços para os quais ele direciona o consumidor. A medida também alcançaria anúncios exibidos no YouTube.",
+          "O PPC Land e outros veículos relatam que um dos objetivos é facilitar a identificação de anúncios de sites de apostas sem autorização. Ou seja, a motivação noticiada não é fiscalizar pequenas empresas, e sim ampliar a transparência da publicidade online.",
+        ],
+      },
+      {
+        heading: "O que ainda não está claro",
+        paragraphs: [
+          "Não conseguimos abrir a página oficial da Agência Gov a partir do nosso ambiente, então este texto se baseia no que o resumo das reportagens traz. As fontes divergem em detalhes, como a data exata em que a medida foi publicada.",
+          "Também não está claro como e quando o Google vai mudar a ferramenta, nem se o Google vai contestar a decisão. Quem anuncia deve acompanhar as comunicações do Google e do órgão antes de tomar qualquer decisão com base nesta notícia.",
+        ],
+      },
+      {
+        heading: "Por que vale olhar para as suas campanhas",
+        paragraphs: [
+          "Se mais dados de anúncios ficarem públicos, informações como o período de veiculação e a página de destino podem ficar mais fáceis de consultar por qualquer pessoa. Isso é uma consequência possível, não algo confirmado, mas é um bom motivo para manter as campanhas em ordem.",
+          "Na prática, vale conferir se a página de destino de cada anúncio está funcionando, se a oferta descrita no anúncio é a mesma que aparece nela e se preços, prazos e condições estão corretos e atualizados.",
+        ],
+      },
+      {
+        heading: "Checklist simples para anunciantes",
+        paragraphs: [
+          "Reveja os anúncios ativos e pause os que apontam para páginas antigas ou fora do ar. Confirme que o nome da empresa, o contato e as condições da oferta estão claros e verdadeiros, sem promessas que você não possa cumprir.",
+          "Se quiser apoio para revisar campanhas e páginas de destino, a Analisarty pode ajudar a organizar o tráfego pago e as landing pages com informações claras e consistentes.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Agência Gov: Senacon determina que Google amplie informações sobre anúncios pagos",
+        url: "https://agenciagov.ebc.com.br/noticias/202611/senacon-determina-que-google-amplie-informacoes-sobre-anuncios-pagos",
+      },
+      {
+        name: "Focus.gn: Senacon dá 10 dias ao Google para ampliar dados de anúncios",
+        url: "https://focusgn.com/brasil/google-anuncios-transparencia-senacon",
+      },
+      {
+        name: "PPC Land: Google faces R$200,000 a day unless it shows Brazil how far its ads reach",
+        url: "https://ppc.land/google-faces-r-200-000-a-day-unless-it-shows-brazil-how-far-its-ads-reach/",
+      },
+    ],
+  },
 ];

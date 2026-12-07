@@ -63,7 +63,7 @@ body {
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
-  animation: text-shimmer 7s linear infinite;
+  animation: text-shimmer 2.5s linear 1;
 }
 
 @keyframes text-shimmer {

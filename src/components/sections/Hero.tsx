@@ -21,16 +21,19 @@ function AuroraBackground() {
     <div className="absolute inset-0 -z-10 overflow-hidden">
       <motion.div
         className="absolute -left-40 top-[-10%] h-[560px] w-[560px] rounded-full bg-blue-600/30 blur-[140px]"
+        style={{ willChange: "transform" }}
         animate={{ x: [0, 60, -20, 0], y: [0, 40, -30, 0] }}
         transition={{ duration: 22, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
         className="absolute right-[-10%] top-[10%] h-[460px] w-[460px] rounded-full bg-blue-400/20 blur-[130px]"
+        style={{ willChange: "transform" }}
         animate={{ x: [0, -50, 30, 0], y: [0, 30, 60, 0] }}
         transition={{ duration: 26, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
         className="absolute bottom-[-20%] left-1/3 h-[420px] w-[420px] rounded-full bg-blue-500/15 blur-[120px]"
+        style={{ willChange: "transform" }}
         animate={{ x: [0, 40, -40, 0], y: [0, -30, 20, 0] }}
         transition={{ duration: 30, repeat: Infinity, ease: "easeInOut" }}
       />
@@ -61,6 +64,8 @@ export function Hero() {
           <img
             src="/images/globo-rotacao.webp"
             alt=""
+            width={300}
+            height={264}
             fetchPriority="high"
             decoding="async"
             className="w-[min(85vw,480px)] max-w-none lg:w-[min(72vw,1150px)]"

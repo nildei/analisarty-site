@@ -7,8 +7,10 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Button } from "@/components/ui/Button";
 import { Accordion } from "@/components/ui/Accordion";
 import { services, siteConfig, buildWhatsAppLink } from "@/lib/site-config";
+import { blogPosts } from "@/lib/blog-posts";
 
 const service = services.find((item) => item.id === "google-perfil")!;
+const relatedPost = blogPosts.find((post) => post.slug === "perfil-empresa-google-suspenso-formulario-recurso");
 const pageUrl = `${siteConfig.url}/recuperar-perfil-suspenso-google`;
 
 export const metadata: Metadata = {
@@ -226,6 +228,22 @@ export default function Page() {
           </Reveal>
         </Container>
       </section>
+
+      {relatedPost && (
+        <section className="py-16 lg:py-20">
+          <Container className="max-w-3xl">
+            <SectionHeading eyebrow="Para saber mais" title="Artigo relacionado" />
+            <Reveal className="mt-8">
+              <Link
+                href={`/blog/${relatedPost.slug}`}
+                className="hover-glow flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-5 transition-colors hover:border-blue-400/30"
+              >
+                <span className="text-sm font-medium text-white/80">{relatedPost.title}</span>
+              </Link>
+            </Reveal>
+          </Container>
+        </section>
+      )}
 
       <section className="py-16 lg:py-24">
         <Container>

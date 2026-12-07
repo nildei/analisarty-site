@@ -29,6 +29,7 @@ const cases = [
     segment: "Academia e saúde",
     image: "/images/case-basicfit.jpg",
     imageAspect: "aspect-video",
+    fit: "cover" as const,
     badge: "Site no ar",
     description:
       "Site institucional responsivo para apresentar modalidades, planos e estrutura da academia, com navegação rápida e integração direta com WhatsApp.",
@@ -38,6 +39,7 @@ const cases = [
     segment: "Revenda de veículos",
     image: "/images/case-cmmultimarcas.jpg",
     imageAspect: "aspect-video",
+    fit: "cover" as const,
     badge: "Site no ar",
     description:
       "Site para revenda de veículos com estoque em destaque, simulação de financiamento e avaliação de usados, pensado para gerar contato qualificado.",
@@ -46,7 +48,8 @@ const cases = [
     name: "Evolux",
     segment: "Produtividade e metas",
     image: "/images/case-evolux.png",
-    imageAspect: "aspect-square",
+    imageAspect: "aspect-video",
+    fit: "contain" as const,
     badge: "App no ar",
     description:
       "Aplicativo desenvolvido para a Evolux acompanhar tarefas e metas diretamente pelo celular, com login próprio e identidade visual exclusiva da marca.",
@@ -74,6 +77,7 @@ export function SocialProof() {
                     src={item.image}
                     alt={`${item.badge === "App no ar" ? "Aplicativo" : "Site"} desenvolvido pela Analisarty para ${item.name}`}
                     className={`${item.imageAspect} border-0`}
+                    fit={item.fit}
                   />
                   <span className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-emerald-300 backdrop-blur-sm">
                     {item.badge}

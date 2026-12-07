@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import { preload } from "react-dom";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, Eye, ShieldCheck, Users } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -38,6 +39,7 @@ function AuroraBackground() {
 }
 
 export function Hero() {
+  preload("/images/globo-rotacao.webp", { as: "image", fetchPriority: "high" });
   const sectionRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -60,6 +62,7 @@ export function Hero() {
             src="/images/globo-rotacao.webp"
             alt=""
             fetchPriority="high"
+            decoding="async"
             className="w-[min(85vw,480px)] max-w-none lg:w-[min(72vw,1150px)]"
           />
         </motion.div>

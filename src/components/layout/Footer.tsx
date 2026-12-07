@@ -51,9 +51,9 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="TikTok"
-              className="flex size-[30px] items-center justify-center rounded-[8px] bg-white/5 text-[11px] font-bold text-white/70 transition-colors hover:bg-white/10 hover:text-white"
+              className="transition-transform hover:scale-110"
             >
-              TT
+              <Image src="/images/tiktok-icon.png" alt="" width={30} height={30} className="size-[30px] rounded-[8px]" />
             </a>
           </div>
           <a

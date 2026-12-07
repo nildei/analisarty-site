@@ -12,8 +12,14 @@ export const siteConfig = {
   instagram: "https://www.instagram.com/analisarty",
   instagramHandle: "@analisarty",
   linkedin: "https://www.linkedin.com/in/analisarty-neg%C3%B3cios-online-2117b4355/",
+  tiktok: "https://www.tiktok.com/@analisarty_negocios",
+  tiktokHandle: "@analisarty_negocios",
+  googleMapsProfile: "https://www.google.com/maps/place/?q=place_id:ChIJH2ShyZFfckwRhJ2fy_qFn3o",
   areaServed: "Contagem, região metropolitana de Belo Horizonte e todo o Brasil",
   locale: "pt_BR",
+  /** Used consistently across the site, the Perfil da Empresa no Google and social bios. */
+  differentiator:
+    "Especialista em Perfil da Empresa no Google para pequenos negócios, com diagnóstico gratuito e recuperação de perfis suspensos.",
 } as const;
 
 export type ServiceId =

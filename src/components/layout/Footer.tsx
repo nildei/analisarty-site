@@ -46,7 +46,24 @@ export function Footer() {
             >
               <Image src="/images/linkedin-icon.png" alt="" width={30} height={30} className="size-[30px] rounded-[6px]" />
             </a>
+            <a
+              href={siteConfig.tiktok}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok"
+              className="flex size-[30px] items-center justify-center rounded-[8px] bg-white/5 text-[11px] font-bold text-white/70 transition-colors hover:bg-white/10 hover:text-white"
+            >
+              TT
+            </a>
           </div>
+          <a
+            href={siteConfig.googleMapsProfile}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-block text-sm text-blue-300 underline decoration-blue-300/30 underline-offset-2 hover:text-blue-200"
+          >
+            Ver avaliações no Google
+          </a>
         </div>
 
         <div>

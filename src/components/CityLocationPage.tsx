@@ -17,6 +17,7 @@ import { Accordion } from "@/components/ui/Accordion";
 import { services, faqItems, siteConfig, buildWhatsAppLink } from "@/lib/site-config";
 import { blogPosts } from "@/lib/blog-posts";
 import { cities, type CityDefinition } from "@/lib/cities";
+import { serviceCityPages } from "@/lib/service-city-pages";
 
 const iconMap = {
   MapPin,
@@ -29,11 +30,13 @@ const iconMap = {
 };
 
 export function CityLocationPage({ city }: { city: CityDefinition }) {
-  const relatedServices = services.filter((service) => city.relatedServiceIds.includes(service.id));
   const relatedPosts = blogPosts.filter((post) =>
     post.relatedServiceIds.some((id) => city.relatedServiceIds.includes(id)),
   );
   const otherCities = cities.filter((item) => item.slug !== city.slug);
+  const cityServicePages = serviceCityPages.filter((item) => item.citySlug === city.slug);
+  const servicePageFor = (serviceId: string) =>
+    cityServicePages.find((item) => item.serviceId === serviceId);
   const pageUrl = `${siteConfig.url}/agencia-de-marketing-em-${city.slug}`;
 
   const localFaq = [
@@ -162,42 +165,65 @@ export function CityLocationPage({ city }: { city: CityDefinition }) {
         </Container>
       </section>
 
-      {relatedServices.length > 0 && (
-        <section className="py-16 lg:py-20">
-          <Container>
-            <SectionHeading
-              eyebrow="Soluções"
-              title={`O que fazemos por empresas em ${city.name}`}
-              description="Os serviços mais procurados por quem quer aparecer melhor no Google na sua região."
-            />
-            <div className="mt-10 grid gap-5 sm:grid-cols-2">
-              {relatedServices.map((service, index) => {
-                const Icon = iconMap[service.icon as keyof typeof iconMap];
-                return (
-                  <Reveal key={service.id} delay={index * 0.08}>
-                    <Link
-                      href={`/servicos/${service.id}`}
-                      className="hover-glow group flex h-full flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-colors hover:border-blue-400/30"
-                    >
-                      <span className="flex size-11 items-center justify-center rounded-xl bg-blue-500/15 text-blue-300">
-                        <Icon className="size-5" />
-                      </span>
-                      <h3 className="font-[family-name:var(--font-display)] text-base font-bold text-white">
-                        {service.title}
-                      </h3>
-                      <p className="text-sm text-white/60">{service.description}</p>
-                      <span className="mt-auto flex items-center gap-1.5 text-sm font-medium text-blue-300 group-hover:text-blue-200">
-                        Saiba mais
-                        <ArrowRight className="size-4" />
-                      </span>
-                    </Link>
-                  </Reveal>
-                );
-              })}
-            </div>
-          </Container>
-        </section>
-      )}
+      <section className="py-16 lg:py-20">
+        <Container>
+          <SectionHeading
+            eyebrow="Soluções"
+            title={`O que fazemos por empresas em ${city.name}`}
+            description="Todos os nossos serviços, disponíveis para empresas da sua região."
+          />
+          <div className="mt-10 grid gap-5 sm:grid-cols-2">
+            {services.map((service, index) => {
+              const Icon = iconMap[service.icon as keyof typeof iconMap];
+              const dedicatedPage = servicePageFor(service.id);
+              const href = dedicatedPage ? `/${dedicatedPage.slug}` : `/servicos/${service.id}`;
+              return (
+                <Reveal key={service.id} delay={index * 0.06}>
+                  <Link
+                    href={href}
+                    className="hover-glow group flex h-full flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-colors hover:border-blue-400/30"
+                  >
+                    <span className="flex size-11 items-center justify-center rounded-xl bg-blue-500/15 text-blue-300">
+                      <Icon className="size-5" />
+                    </span>
+                    <h3 className="font-[family-name:var(--font-display)] text-base font-bold text-white">
+                      {service.title}
+                      {dedicatedPage ? ` em ${city.name}` : ""}
+                    </h3>
+                    <p className="text-sm text-white/60">{service.description}</p>
+                    <span className="mt-auto flex items-center gap-1.5 text-sm font-medium text-blue-300 group-hover:text-blue-200">
+                      Saiba mais
+                      <ArrowRight className="size-4" />
+                    </span>
+                  </Link>
+                </Reveal>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-16 lg:py-20">
+        <Container className="max-w-3xl">
+          <SectionHeading eyebrow="Recuperação" title="Perfil suspenso no Google?" />
+          <Reveal className="mt-8">
+            <Link
+              href="/recuperar-perfil-suspenso-google"
+              className="hover-glow flex items-center justify-between gap-4 rounded-2xl border border-amber-400/20 bg-amber-500/5 p-6 transition-colors hover:border-amber-400/40"
+            >
+              <span>
+                <span className="block font-[family-name:var(--font-display)] text-base font-bold text-white">
+                  Recuperação de Perfil Suspenso no Google
+                </span>
+                <span className="mt-1 block text-sm text-white/60">
+                  Entenda as causas mais comuns e como reativar o Perfil da Empresa.
+                </span>
+              </span>
+              <ArrowRight className="size-4 shrink-0 text-amber-300" />
+            </Link>
+          </Reveal>
+        </Container>
+      </section>
 
       <section className="py-16 lg:py-20">
         <Container className="max-w-3xl">

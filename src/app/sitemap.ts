@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteConfig, services } from "@/lib/site-config";
 import { blogPosts } from "@/lib/blog-posts";
 import { cities } from "@/lib/cities";
+import { serviceCityPages } from "@/lib/service-city-pages";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
@@ -21,6 +22,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
+    ...serviceCityPages.map((page) => ({
+      url: `${siteConfig.url}/${page.slug}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.65,
+    })),
+    {
+      url: `${siteConfig.url}/recuperar-perfil-suspenso-google`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.65,
+    },
     { url: `${siteConfig.url}/blog`, lastModified, changeFrequency: "weekly", priority: 0.7 },
     ...blogPosts.map((post) => ({
       url: `${siteConfig.url}/blog/${post.slug}`,

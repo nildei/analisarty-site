@@ -37,7 +37,7 @@ export function JsonLd() {
       areaServed: "BR",
       availableLanguage: ["Portuguese"],
     },
-    sameAs: [siteConfig.instagram, siteConfig.linkedin],
+    sameAs: [siteConfig.instagram, siteConfig.linkedin, siteConfig.tiktok, siteConfig.googleMapsProfile],
     priceRange: "$$",
     serviceType: [
       "Otimização do Perfil da Empresa no Google",

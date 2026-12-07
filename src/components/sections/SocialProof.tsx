@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Quote } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -112,15 +111,12 @@ export function SocialProof() {
                       <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white/60">
                         Antes
                       </span>
-                      <div className="overflow-hidden rounded-2xl border border-white/10">
-                        <Image
-                          src={item.before.image}
-                          alt={`Perfil da Empresa no Google de ${item.name} antes da otimização: nota ${item.before.rating}, ${item.before.reviews}`}
-                          width={700}
-                          height={774}
-                          className="w-full"
-                        />
-                      </div>
+                      <PhotoMotion
+                        src={item.before.image}
+                        alt={`Perfil da Empresa no Google de ${item.name} antes da otimização: nota ${item.before.rating}, ${item.before.reviews}`}
+                        className="aspect-square border-0"
+                        objectPosition="top"
+                      />
                       <p className="mt-2 text-sm text-white/50">
                         {item.before.rating} ★ · {item.before.reviews}
                       </p>
@@ -129,15 +125,12 @@ export function SocialProof() {
                       <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-emerald-300">
                         Depois
                       </span>
-                      <div className="overflow-hidden rounded-2xl border border-white/10">
-                        <Image
-                          src={item.after.image}
-                          alt={`Perfil da Empresa no Google de ${item.name} depois da otimização: nota ${item.after.rating}, ${item.after.reviews}`}
-                          width={954}
-                          height={872}
-                          className="w-full"
-                        />
-                      </div>
+                      <PhotoMotion
+                        src={item.after.image}
+                        alt={`Perfil da Empresa no Google de ${item.name} depois da otimização: nota ${item.after.rating}, ${item.after.reviews}`}
+                        className="aspect-square border-0"
+                        objectPosition="top"
+                      />
                       <p className="mt-2 text-sm text-emerald-300/80">
                         {item.after.rating} ★ · {item.after.reviews}
                       </p>

@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { Button } from "@/components/ui/Button";
+import Image from "next/image";
 import { blogPosts } from "@/lib/blog-posts";
 import { services, siteConfig, buildWhatsAppLink, defaultWhatsAppMessage } from "@/lib/site-config";
 import { cities } from "@/lib/cities";
@@ -83,6 +84,9 @@ export default async function BlogPostPage({
     author: {
       "@type": "Person",
       name: siteConfig.founder,
+      jobTitle: siteConfig.founderRole,
+      url: `${siteConfig.url}/#sobre`,
+      sameAs: [siteConfig.instagram, siteConfig.linkedin],
     },
     publisher: {
       "@type": "Organization",
@@ -174,6 +178,33 @@ export default async function BlogPostPage({
           )}
 
           <Reveal className="mt-14">
+            <div className="flex items-start gap-4 rounded-3xl border border-white/10 bg-white/[0.02] p-6">
+              <Image
+                src="/images/nildei-almeida.jpg"
+                alt={siteConfig.founder}
+                width={56}
+                height={56}
+                className="size-14 shrink-0 rounded-full object-cover"
+              />
+              <div>
+                <p className="font-[family-name:var(--font-display)] text-sm font-bold text-white">
+                  {siteConfig.founder}
+                </p>
+                <p className="text-xs text-blue-300">{siteConfig.founderRole}</p>
+                <p className="mt-2 text-sm leading-relaxed text-white/60">
+                  À frente da Analisarty, trabalha com soluções digitais voltadas ao
+                  desenvolvimento de micro e pequenas empresas, unindo estratégia, marketing e
+                  tecnologia.{" "}
+                  <Link href="/#sobre" className="text-blue-300 hover:text-blue-200">
+                    Conheça a história completa
+                  </Link>
+                  .
+                </p>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal className="mt-6">
             <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-7">
               <p className="text-base text-white/70">
                 Quer conversar sobre a presença digital da sua empresa?

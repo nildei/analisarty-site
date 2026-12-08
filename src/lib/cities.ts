@@ -84,14 +84,14 @@ export const cities: CityDefinition[] = [
         sourceUrl: "https://diariodocomercio.com.br/integra-minas/desenvolvimento-economico-betim/",
       },
       {
-        text: "Em 2026, foi reconhecida pelo Sebrae como um dos três melhores municípios de Minas Gerais para se fazer negócios.",
+        text: "Em 2026, foi reconhecida no Prêmio Sebrae Prefeitura Empreendedora como um dos três municípios de Minas Gerais que mais simplificam o ambiente de negócios.",
         sourceName: "Diário do Comércio",
         sourceUrl: "https://diariodocomercio.com.br/integra-minas/desenvolvimento-economico-betim/",
       },
     ],
     context: [
       "Betim cresceu em torno da indústria automotiva e petroquímica, mas é o comércio e os serviços ao redor dessas fábricas, oficinas, autopeças, alimentação, prestadores de serviço, que mais dependem de aparecer bem no Google para captar clientes no dia a dia.",
-      "Com o reconhecimento recente do Sebrae como um dos melhores municípios de MG para empreender, a concorrência entre pequenas empresas locais por visibilidade tende a crescer, o que torna o Perfil da Empresa no Google bem estruturado ainda mais decisivo.",
+      "Com o reconhecimento recente do Prêmio Sebrae Prefeitura Empreendedora pela simplificação do ambiente de negócios, a concorrência entre pequenas empresas locais por visibilidade tende a crescer, o que torna o Perfil da Empresa no Google bem estruturado ainda mais decisivo.",
     ],
     relatedServiceIds: ["google-perfil", "seo-local"],
   },

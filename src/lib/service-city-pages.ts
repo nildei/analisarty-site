@@ -77,6 +77,6 @@ export const serviceCityPages: ServiceCityPage[] = [
     serviceId: "google-perfil",
     citySlug: "betim",
     connector:
-      "Betim foi reconhecida pelo Sebrae como um dos três melhores municípios de Minas Gerais para empreender, o que também significa mais concorrência entre pequenas empresas por visibilidade no Google, tornando o Perfil da Empresa bem estruturado ainda mais decisivo.",
+      "Betim foi reconhecida no Prêmio Sebrae Prefeitura Empreendedora como um dos três municípios de Minas Gerais que mais simplificam o ambiente de negócios, o que também significa mais concorrência entre pequenas empresas por visibilidade no Google, tornando o Perfil da Empresa bem estruturado ainda mais decisivo.",
   },
 ];

@@ -24,6 +24,68 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-desligar-parceiros-de-reserva-perfil-empresa",
+    title: "Google permite desligar parceiros de reserva no Perfil da Empresa: o que conferir no seu negócio",
+    metaDescription:
+      "O Google passou a permitir que empresas desliguem provedores de reserva no Perfil da Empresa. Veja o que foi noticiado e como revisar quem aparece no seu perfil.",
+    excerpt:
+      "Segundo a imprensa especializada, o boletim de dezembro do Google para pequenos negócios trouxe um controle sobre provedores de reserva. Entenda o que foi noticiado e o que revisar.",
+    publishedAt: "2026-12-09",
+    keywords: ["perfil da empresa google", "provedor de reserva google", "agendamento google maps", "google business profile", "reservas online"],
+    relatedServiceIds: ["google-perfil", "seo-local"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com o PPC Land, o boletim de dezembro de 2026 do Google para pequenos negócios informa que empresas que aceitam reservas ou agendamentos já podem desligar, por conta própria, provedores de reserva individuais no Perfil da Empresa. Antes, segundo a reportagem, era preciso pedir a cada plataforma que interrompesse o envio dos dados.",
+          "Não conseguimos abrir o boletim original do Google a partir do nosso ambiente. Por isso, os detalhes abaixo dependem da cobertura da imprensa e podem mudar. Confirme sempre no seu próprio painel e na página de ajuda do Google.",
+        ],
+      },
+      {
+        heading: "Como o controle funciona, segundo a reportagem",
+        paragraphs: [
+          "O PPC Land descreve um caminho simples: abrir o Perfil da Empresa, entrar na seção de reservas, desligar a chave do provedor de terceiros e confirmar. A reportagem também menciona que restaurantes podem desativar separadamente a exibição de retirada ou entrega.",
+          "Como a disponibilidade pode variar por país e por tipo de negócio, é possível que essa opção ainda não apareça para todos no Brasil. Não encontramos confirmação oficial sobre a data de chegada ao país.",
+        ],
+      },
+      {
+        heading: "Um cuidado apontado na cobertura",
+        paragraphs: [
+          "A reportagem relata que donos de negócio que desativaram a função de chamadas nas configurações do perfil não recuperaram o link de reserva. Em vez dele, apareceu um aviso de que o negócio não aceita reservas pelo Google.",
+          "Ou seja, desligar um provedor pode tirar o botão de reserva do perfil. Antes de mexer, vale ter claro por qual canal o cliente vai agendar depois.",
+        ],
+      },
+      {
+        heading: "Por que isso importa para pequenas empresas",
+        paragraphs: [
+          "Botões de reserva e agendamento aparecem para quem pesquisa a empresa no Google e no Maps. Se um provedor antigo, que você já não usa, continua ligado, o cliente pode cair em uma agenda que ninguém acompanha ou em condições desatualizadas.",
+          "Esse tema se soma a outros que já tratamos aqui, como o link de agendamento no Perfil da Empresa e o botão de mensagem no Google Maps. Em todos eles, a regra é a mesma: o que aparece no perfil precisa refletir como o atendimento realmente funciona hoje.",
+        ],
+      },
+      {
+        heading: "Checklist para revisar o seu perfil",
+        paragraphs: [
+          "Abra o seu Perfil da Empresa e veja quais botões de reserva, agendamento ou pedido aparecem. Confirme se cada plataforma listada ainda é usada, se a agenda está atualizada e se o contato de atendimento (telefone ou WhatsApp) está correto.",
+          "Se algum provedor não faz mais sentido, avalie desligá-lo conforme as instruções do Google, mantendo antes um canal alternativo de agendamento. Se quiser apoio para organizar o perfil e os canais de atendimento, a Analisarty pode ajudar.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "PPC Land: Google hands local businesses the off switch for their booking partners",
+        url: "https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/",
+      },
+      {
+        name: "Search Engine Journal: Google restaurants opt out of ordering providers",
+        url: "https://www.searchenginejournal.com/google-restaurants-opt-out-ordering-providers/594794/",
+      },
+      {
+        name: "Ajuda do Google: Set up bookings through a provider",
+        url: "https://support.google.com/business/answer/7475773",
+      },
+    ],
+  },
+  {
     slug: "guia-perfil-empresa-google",
     title: "Perfil da Empresa no Google: guia completo para aparecer nas buscas locais",
     metaDescription:

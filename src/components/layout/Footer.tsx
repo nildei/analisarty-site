@@ -64,6 +64,11 @@ export function Footer() {
           >
             Ver avaliações no Google
           </a>
+          <address className="mt-4 text-sm not-italic leading-relaxed text-white/50">
+            {siteConfig.address.street} - {siteConfig.address.neighborhood}
+            <br />
+            {siteConfig.address.city} - {siteConfig.address.state}
+          </address>
         </div>
 
         <div>

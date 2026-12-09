@@ -23,6 +23,7 @@ export function ServiceCityPage({
 
   const localFaq = [
     ...service.faqIndices.slice(0, 2).map((index) => faqItems[index]),
+    ...(entry.extraFaq ?? []),
     {
       question: `A Analisarty tem escritório em ${city.name}?`,
       answer: `Não. Atendemos empresas em ${city.name} de forma 100% remota, assim como em toda a região metropolitana de Belo Horizonte. Diagnóstico, reuniões e suporte acontecem por WhatsApp e videochamada, sem custo de deslocamento repassado para o cliente.`,

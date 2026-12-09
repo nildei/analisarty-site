@@ -11,6 +11,13 @@ export function JsonLd() {
     logo: `${siteConfig.url}/images/logo-analisarty.png`,
     image: `${siteConfig.url}/opengraph-image.jpg`,
     description: siteConfig.description,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: `${siteConfig.address.street}, ${siteConfig.address.neighborhood}`,
+      addressLocality: siteConfig.address.city,
+      addressRegion: siteConfig.address.state,
+      addressCountry: "BR",
+    },
     founder: {
       "@type": "Person",
       name: siteConfig.founder,

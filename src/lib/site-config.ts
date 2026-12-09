@@ -15,6 +15,12 @@ export const siteConfig = {
   tiktok: "https://www.tiktok.com/@analisarty_negocios",
   tiktokHandle: "@analisarty_negocios",
   googleMapsProfile: "https://www.google.com/maps/place/?q=place_id:ChIJH2ShyZFfckwRhJ2fy_qFn3o",
+  address: {
+    street: "Rua Portugal, 11 C",
+    neighborhood: "Glória",
+    city: "Contagem",
+    state: "MG",
+  },
   areaServed: "Contagem, região metropolitana de Belo Horizonte e todo o Brasil",
   locale: "pt_BR",
   /** Used consistently across the site, the Perfil da Empresa no Google and social bios. */

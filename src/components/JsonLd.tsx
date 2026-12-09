@@ -16,6 +16,7 @@ export function JsonLd() {
       streetAddress: `${siteConfig.address.street}, ${siteConfig.address.neighborhood}`,
       addressLocality: siteConfig.address.city,
       addressRegion: siteConfig.address.state,
+      postalCode: siteConfig.address.postalCode,
       addressCountry: "BR",
     },
     founder: {

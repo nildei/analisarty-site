@@ -20,6 +20,7 @@ export const siteConfig = {
     neighborhood: "Glória",
     city: "Contagem",
     state: "MG",
+    postalCode: "32340-010",
   },
   areaServed: "Contagem, região metropolitana de Belo Horizonte e todo o Brasil",
   locale: "pt_BR",

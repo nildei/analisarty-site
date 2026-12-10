@@ -11,7 +11,10 @@ export const metadata: Metadata = {
   title: "Blog",
   description:
     "Conteúdo sobre Perfil da Empresa no Google, SEO local, tráfego pago, sites e gestão para pequenas empresas.",
-  alternates: { canonical: "/blog" },
+  alternates: {
+    canonical: "/blog",
+    types: { "application/rss+xml": `${siteConfig.url}/blog/rss.xml` },
+  },
   openGraph: {
     title: `Blog | ${siteConfig.fullName}`,
     url: `${siteConfig.url}/blog`,
@@ -39,12 +42,22 @@ export default function BlogPage() {
 
       <Container className="relative">
         <SectionHeading
+          as="h1"
           eyebrow="Blog"
           align="center"
-          title="Conteúdo sobre presença digital para pequenas empresas."
+          title="Conteúdo sobre presença digital para pequenos negócios."
           description="Artigos sobre Perfil da Empresa no Google, SEO local, tráfego pago, sites e gestão, sem fórmulas prontas e sem promessas de resultado garantido."
           className="mx-auto"
         />
+
+        <div className="mt-6 flex justify-center">
+          <a
+            href="/blog/rss.xml"
+            className="text-xs font-medium text-white/40 underline decoration-white/20 underline-offset-2 hover:text-white/70"
+          >
+            Assinar feed RSS
+          </a>
+        </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {sorted.map((post, index) => (

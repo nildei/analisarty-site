@@ -34,6 +34,7 @@ export async function generateMetadata({
       description: post.metaDescription,
       url: `${siteConfig.url}/blog/${post.slug}`,
       publishedTime: post.publishedAt,
+      modifiedTime: post.updatedAt ?? post.publishedAt,
     },
   };
 }
@@ -78,14 +79,14 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.metaDescription,
     datePublished: post.publishedAt,
-    dateModified: post.publishedAt,
+    dateModified: post.updatedAt ?? post.publishedAt,
     url: pageUrl,
     mainEntityOfPage: pageUrl,
     author: {
       "@type": "Person",
       name: siteConfig.founder,
       jobTitle: siteConfig.founderRole,
-      url: `${siteConfig.url}/#sobre`,
+      url: `${siteConfig.url}/sobre`,
       sameAs: [siteConfig.instagram, siteConfig.linkedin],
     },
     publisher: {
@@ -126,7 +127,11 @@ export default async function BlogPostPage({
 
           <Reveal>
             <span className="text-xs font-medium text-white/40">
-              {formatDate(post.publishedAt)} · Por {siteConfig.founder}
+              Publicado em {formatDate(post.publishedAt)}
+              {post.updatedAt && post.updatedAt !== post.publishedAt && (
+                <> · Atualizado em {formatDate(post.updatedAt)}</>
+              )}{" "}
+              · Por {siteConfig.founder}
             </span>
           </Reveal>
 
@@ -195,7 +200,7 @@ export default async function BlogPostPage({
                   À frente da Analisarty, trabalha com soluções digitais voltadas ao
                   desenvolvimento de micro e pequenas empresas, unindo estratégia, marketing e
                   tecnologia.{" "}
-                  <Link href="/#sobre" className="text-blue-300 hover:text-blue-200">
+                  <Link href="/sobre" className="text-blue-300 hover:text-blue-200">
                     Conheça a história completa
                   </Link>
                   .

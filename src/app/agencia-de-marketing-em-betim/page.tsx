@@ -7,7 +7,7 @@ const city = cities.find((item) => item.slug === "betim")!;
 
 export const metadata: Metadata = {
   title: `Agência de Marketing Digital em ${city.name}`,
-  description: `Otimização do Perfil da Empresa no Google e SEO Local para empresas de ${city.name}, um dos melhores municípios de MG para empreender. Diagnóstico gratuito.`,
+  description: `Otimização do Perfil da Empresa no Google e SEO Local para empresas de ${city.name}, reconhecida pelo Sebrae pela simplificação de processos. Diagnóstico gratuito.`,
   alternates: { canonical: `/agencia-de-marketing-em-${city.slug}` },
   openGraph: {
     title: `Agência de Marketing Digital em ${city.name}`,

@@ -8,6 +8,7 @@ export function SectionHeading({
   align = "left",
   tone = "dark",
   className,
+  as: Heading = "h2",
 }: {
   eyebrow?: string;
   title: React.ReactNode;
@@ -15,6 +16,7 @@ export function SectionHeading({
   align?: "left" | "center";
   tone?: "dark" | "light";
   className?: string;
+  as?: "h1" | "h2";
 }) {
   return (
     <div
@@ -40,14 +42,14 @@ export function SectionHeading({
         </Reveal>
       )}
       <Reveal delay={0.08}>
-        <h2
+        <Heading
           className={cn(
             "font-[family-name:var(--font-display)] text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[2.75rem]",
             tone === "dark" ? "text-white" : "text-navy-950",
           )}
         >
           {title}
-        </h2>
+        </Heading>
       </Reveal>
       {description && (
         <Reveal delay={0.16}>

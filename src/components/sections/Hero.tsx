@@ -11,7 +11,7 @@ import { PhotoMotion } from "@/components/graphics/PhotoMotion";
 import { buildWhatsAppLink, defaultWhatsAppMessage } from "@/lib/site-config";
 
 const benefits = [
-  { icon: Eye, label: "Mais visibilidade para sua empresa" },
+  { icon: Eye, label: "Mais visibilidade para o seu negócio" },
   { icon: ShieldCheck, label: "Mais credibilidade no ambiente digital" },
   { icon: Users, label: "Mais oportunidades de conquistar clientes" },
 ];
@@ -140,7 +140,7 @@ export function Hero() {
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 rounded-full bg-blue-600 py-1.5 pl-6 pr-1.5 text-base font-semibold text-white shadow-[0_18px_40px_-12px_rgba(23,105,255,0.55)] transition-all hover:gap-4 hover:bg-blue-500 hover:shadow-[0_22px_48px_-12px_rgba(23,105,255,0.7)]"
             >
-              Quero fazer minha empresa crescer
+              Quero fazer meu negócio crescer
               <span className="flex size-10 items-center justify-center rounded-full bg-navy-950 transition-transform group-hover:scale-110">
                 <ArrowRight className="size-4 text-white" />
               </span>

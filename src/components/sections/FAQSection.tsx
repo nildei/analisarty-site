@@ -12,7 +12,7 @@ export function FAQSection() {
           eyebrow="Dúvidas"
           align="center"
           title="Perguntas frequentes"
-          description="Tire suas dúvidas e descubra como a Analisarty pode ajudar sua empresa."
+          description="Tire suas dúvidas e descubra como a Analisarty pode ajudar seu negócio."
           className="mx-auto"
         />
         <Reveal delay={0.1} className="mt-12">

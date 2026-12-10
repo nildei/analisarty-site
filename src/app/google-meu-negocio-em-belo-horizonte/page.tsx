@@ -10,11 +10,11 @@ const city = cities.find((item) => item.slug === entry.citySlug)!;
 
 export const metadata: Metadata = {
   title: `${service.title} em ${city.name}`,
-  description: `${service.description} Atendimento remoto para empresas de ${city.name}.`,
+  description: `${service.metaDescription} Atendimento remoto para empresas de ${city.name}.`,
   alternates: { canonical: `/${entry.slug}` },
   openGraph: {
     title: `${service.title} em ${city.name}`,
-    description: service.description,
+    description: service.metaDescription,
     url: `${siteConfig.url}/${entry.slug}`,
   },
 };

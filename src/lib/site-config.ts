@@ -44,6 +44,8 @@ export interface ServiceDefinition {
   title: string;
   headline: string;
   description: string;
+  /** Short version for <meta name="description">, kept under ~110 chars so it still fits after a city suffix is appended. */
+  metaDescription: string;
   longDescription: string;
   targetAudience: string;
   benefits: string[];
@@ -61,6 +63,8 @@ export const services: ServiceDefinition[] = [
     headline: "Sua empresa mais visível nas pesquisas do Google.",
     description:
       "Otimizamos o Perfil da Empresa no Google para melhorar sua apresentação, fortalecer sua relevância local e ampliar as oportunidades de ser encontrado por clientes que procuram seus serviços.",
+    metaDescription:
+      "Otimização do Perfil da Empresa no Google para ganhar visibilidade e atrair mais clientes.",
     longDescription:
       "Um perfil bem estruturado aumenta as chances de a sua empresa aparecer nas buscas locais e no Google Maps, exatamente no momento em que o cliente já está procurando o que você oferece. Trabalhamos a estrutura, as categorias e as informações do seu perfil para fortalecer sua presença local.",
     targetAudience:
@@ -85,6 +89,8 @@ export const services: ServiceDefinition[] = [
     headline: "Apareça para quem já procura o que você oferece na sua região.",
     description:
       "Trabalhamos SEO Local para melhorar a posição da sua empresa nas buscas regionais, unindo o Perfil da Empresa no Google, o site e as informações consistentes que o Google usa para decidir quem mostrar primeiro.",
+    metaDescription:
+      "SEO Local unindo Perfil da Empresa no Google, site e dados consistentes para aparecer primeiro nas buscas.",
     longDescription:
       "SEO Local não depende de pagar por anúncios: é um trabalho contínuo sobre relevância, distância e reputação, os três fatores que o próprio Google usa para ordenar os resultados de busca por região. Ajustamos esses pontos de forma consistente entre o perfil, o site e as citações da sua empresa.",
     targetAudience:
@@ -109,6 +115,8 @@ export const services: ServiceDefinition[] = [
     headline: "Coloque sua empresa na frente de quem pode comprar.",
     description:
       "Planejamento e criação de campanhas estratégicas para alcançar públicos qualificados, gerar oportunidades comerciais e aumentar as possibilidades de vendas.",
+    metaDescription:
+      "Campanhas de tráfego pago estratégicas para alcançar públicos qualificados e aumentar vendas.",
     longDescription:
       "Campanhas bem planejadas colocam sua empresa na frente de pessoas com intenção real de compra, no momento certo da jornada. Acompanhamos o desempenho de perto para direcionar o orçamento para o que realmente gera oportunidades de negócio.",
     targetAudience:
@@ -133,6 +141,8 @@ export const services: ServiceDefinition[] = [
     headline: "Organize o primeiro contato antes que ele vire uma oportunidade perdida.",
     description:
       "Estruturamos a automação do pré-atendimento pelo WhatsApp para organizar contatos, qualificar oportunidades e agilizar a resposta inicial, sem perder o toque humano no momento de negociar.",
+    metaDescription:
+      "Automação do atendimento pelo WhatsApp para organizar contatos e agilizar a resposta inicial.",
     longDescription:
       "Grande parte das oportunidades se perde nos primeiros minutos, quando ninguém responde a tempo. A automação cuida do pré-atendimento: recebe, organiza e qualifica o contato, para que sua equipe entre na conversa já sabendo o que a pessoa precisa.",
     targetAudience:
@@ -157,6 +167,8 @@ export const services: ServiceDefinition[] = [
     headline: "Transforme sua presença digital em uma vitrine profissional.",
     description:
       "Desenvolvemos sites modernos, responsivos e preparados para mecanismos de busca, ajudando sua empresa a transmitir credibilidade e apresentar seus diferenciais.",
+    metaDescription:
+      "Sites modernos, responsivos e otimizados para buscadores, transmitindo credibilidade ao cliente.",
     longDescription:
       "Um site profissional funciona como a base da sua presença digital, reunindo em um só lugar tudo que o cliente precisa saber sobre a sua empresa. Desenvolvemos com estrutura técnica pensada para mecanismos de busca desde o primeiro dia.",
     targetAudience:
@@ -181,6 +193,8 @@ export const services: ServiceDefinition[] = [
     headline: "Páginas criadas para transformar visitantes em oportunidades.",
     description:
       "Criamos páginas estratégicas com comunicação persuasiva, estrutura comercial e chamadas para ação que incentivam o visitante a entrar em contato.",
+    metaDescription:
+      "Landing pages com copywriting focado em conversão para campanhas e lançamentos de oferta.",
     longDescription:
       "Diferente de um site institucional, a landing page é construída com um único objetivo: converter o visitante em contato. É a página ideal para apoiar uma campanha específica ou o lançamento de uma oferta.",
     targetAudience:
@@ -205,6 +219,8 @@ export const services: ServiceDefinition[] = [
     headline: "Simplifique a gestão e tenha mais controle sobre seu negócio.",
     description:
       "Desenvolvemos aplicativos e sistemas personalizados para ajudar pequenas empresas a organizar informações, automatizar tarefas e melhorar seus processos administrativos.",
+    metaDescription:
+      "Sistemas de gestão personalizados para organizar processos e reduzir retrabalho na empresa.",
     longDescription:
       "Um sistema sob medida reduz retrabalho, centraliza informações e dá mais visibilidade sobre o que está acontecendo no dia a dia do negócio. Desenvolvemos de acordo com os processos reais da sua empresa, não um modelo genérico.",
     targetAudience:

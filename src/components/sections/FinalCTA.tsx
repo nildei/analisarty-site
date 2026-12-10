@@ -18,20 +18,20 @@ export function FinalCTA() {
           </Reveal>
           <Reveal delay={0.08}>
             <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold leading-tight text-white sm:text-4xl">
-              Enquanto seus clientes procuram soluções, sua empresa precisa estar pronta para
-              ser encontrada.
+              Enquanto seus clientes procuram soluções, seu negócio precisa estar pronto para
+              ser encontrado.
             </h2>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-white/65 sm:text-lg">
               Não deixe sua presença digital limitar o potencial do seu negócio. Preencha o
               formulário e converse em poucos minutos com um especialista sobre como a Analisarty
-              pode ajudar sua empresa a conquistar mais visibilidade e oportunidades.
+              pode ajudar sua marca a conquistar mais visibilidade e oportunidades.
             </p>
           </Reveal>
           <Reveal delay={0.24}>
             <ul className="mt-7 space-y-2.5 text-sm text-white/60">
-              <li>✓ Análise de como sua empresa aparece no Google hoje</li>
+              <li>✓ Análise de como seu negócio aparece no Google hoje</li>
               <li>✓ Oportunidades de melhoria priorizadas</li>
               <li>✓ Orientação clara sobre os próximos passos</li>
               <li>✓ Sem custo e sem compromisso</li>

@@ -44,10 +44,11 @@ export default function ServicosPage() {
 
       <Container className="relative">
         <SectionHeading
+          as="h1"
           eyebrow="Serviços"
           align="center"
-          title="Soluções pensadas para cada etapa do crescimento da sua empresa."
-          description="Cada serviço pode ser contratado de forma independente, de acordo com a prioridade e o momento do seu negócio."
+          title="Soluções pensadas para cada etapa do crescimento do seu negócio."
+          description="Cada serviço pode ser contratado de forma independente, de acordo com a prioridade e o momento da sua empresa."
           className="mx-auto"
         />
 

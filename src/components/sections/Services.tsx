@@ -52,8 +52,8 @@ export function Services() {
       <Container>
         <SectionHeading
           eyebrow="Soluções"
-          title="Conheça as soluções que podem impulsionar o crescimento da sua empresa."
-          description="Não basta divulgar sua empresa. Analisamos suas necessidades e unimos marketing, tecnologia e estratégia para construir uma presença digital que gera oportunidades reais."
+          title="Conheça as soluções que podem impulsionar o crescimento do seu negócio."
+          description="Não basta divulgar sua marca. Analisamos suas necessidades e unimos marketing, tecnologia e estratégia para construir uma presença digital que gera oportunidades reais."
         />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">

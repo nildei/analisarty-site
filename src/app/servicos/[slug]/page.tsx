@@ -78,11 +78,11 @@ export async function generateMetadata({
 
   return {
     title: service.title,
-    description: service.description,
+    description: service.metaDescription,
     alternates: { canonical: `/servicos/${service.id}` },
     openGraph: {
       title: `${service.title} | ${siteConfig.fullName}`,
-      description: service.description,
+      description: service.metaDescription,
       url: `${siteConfig.url}/servicos/${service.id}`,
     },
   };

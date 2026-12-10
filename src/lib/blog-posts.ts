@@ -16,6 +16,8 @@ export interface BlogPost {
   metaDescription: string;
   excerpt: string;
   publishedAt: string;
+  /** Set only when the post is actually revised after publishing; otherwise it equals publishedAt. */
+  updatedAt?: string;
   keywords: string[];
   relatedServiceIds: ServiceId[];
   sections: BlogSection[];

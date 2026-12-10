@@ -8,7 +8,7 @@ const steps = [
     number: "01",
     icon: Compass,
     title: "Entendemos",
-    description: "Conhecemos sua empresa, seus desafios, seu público e seus objetivos de crescimento.",
+    description: "Conhecemos seu negócio, seus desafios, seu público e seus objetivos de crescimento.",
   },
   {
     number: "02",
@@ -32,7 +32,7 @@ export function Process() {
           eyebrow="Diferencial consultivo"
           align="center"
           title="Antes de oferecer uma solução, queremos entender o seu negócio."
-          description="Cada empresa possui desafios diferentes. Por isso, nosso trabalho começa entendendo sua realidade: você não precisa contratar tudo de uma vez. Apresentamos um caminho estratégico, respeitando suas necessidades."
+          description="Cada negócio possui desafios diferentes. Por isso, nosso trabalho começa entendendo sua realidade: você não precisa contratar tudo de uma vez. Apresentamos um caminho estratégico, respeitando suas necessidades."
           className="mx-auto"
         />
 

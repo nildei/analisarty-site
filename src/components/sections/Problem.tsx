@@ -8,7 +8,7 @@ import { buildWhatsAppLink } from "@/lib/site-config";
 const situations = [
   {
     icon: EyeOff,
-    title: "Sua empresa não aparece nas pesquisas locais do Google",
+    title: "Seu negócio não aparece nas pesquisas locais do Google",
     description:
       "Quem procura pelo seu serviço acaba encontrando primeiro o concorrente, mesmo que você ofereça mais qualidade.",
   },
@@ -41,11 +41,11 @@ export function Problem() {
           title="Seu negócio pode estar perdendo oportunidades todos os dias sem você perceber."
           description={
             <>
-              Imagine um cliente procurando exatamente pelo produto ou serviço que sua empresa
+              Imagine um cliente procurando exatamente pelo produto ou serviço que o seu negócio
               oferece. Ele pesquisa no Google, compara informações, observa avaliações e escolhe
               aquela que transmite mais confiança.{" "}
               <span className="font-semibold text-white">
-                Sua empresa está entre as opções que ele encontra?
+                Sua marca está entre as opções que ele encontra?
               </span>
             </>
           }

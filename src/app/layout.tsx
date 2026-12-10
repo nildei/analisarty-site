@@ -14,8 +14,8 @@ const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", displa
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `Otimização do Perfil da Empresa no Google | ${siteConfig.name}`,
-    template: `%s | ${siteConfig.name}`,
+    default: `Otimização do Perfil da Empresa no Google | ${siteConfig.fullName}`,
+    template: `%s | ${siteConfig.fullName}`,
   },
   description: siteConfig.description,
   keywords: [
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     locale: siteConfig.locale,
     url: siteConfig.url,
     siteName: siteConfig.fullName,
-    title: `Otimização do Perfil da Empresa no Google | ${siteConfig.name}`,
+    title: `Otimização do Perfil da Empresa no Google | ${siteConfig.fullName}`,
     description: siteConfig.description,
   },
   twitter: {

@@ -26,6 +26,68 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-spam-update-dezembro-2026-pequenas-empresas",
+    title: "Spam update do Google de dezembro de 2026 terminou em um dia: o que a sua empresa deve conferir",
+    metaDescription:
+      "O Google concluiu o spam update de dezembro de 2026 em cerca de 28 horas. Veja o que foi noticiado e como avaliar o seu site sem decisões precipitadas.",
+    excerpt:
+      "Segundo a imprensa especializada, o spam update de dezembro de 2026 foi liberado em 8 de dezembro e concluído em 9 de dezembro. Entenda o que isso significa para o seu site.",
+    publishedAt: "2026-12-11",
+    keywords: ["spam update google", "atualização do google dezembro 2026", "seo para pequenas empresas", "search console", "queda de tráfego"],
+    relatedServiceIds: ["seo-local", "sites"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com o Search Engine Roundtable e o PPC Land, o Google iniciou o spam update de dezembro de 2026 em 8 de dezembro e o marcou como concluído em 9 de dezembro. Segundo o PPC Land, o registro na Search Status Dashboard indica cerca de 28 horas de duração.",
+          "As reportagens também relatam que a atualização é global e vale para todos os idiomas, e que este seria o quinto spam update anunciado pelo Google em 2026. Não conseguimos abrir as páginas das reportagens a partir do nosso ambiente, então este texto se baseia nos resumos disponíveis. Confira os detalhes nas fontes ao final.",
+        ],
+      },
+      {
+        heading: "O que é um spam update",
+        paragraphs: [
+          "Spam updates são ajustes nos sistemas do Google que identificam práticas contrárias às políticas de spam do buscador. Diferem dos core updates, que são mudanças amplas na forma como o Google avalia a relevância das páginas.",
+          "Até onde conseguimos verificar, o Google não detalhou quais táticas esta edição visava. Por isso, evite tirar conclusões sobre o que teria sido alvo da atualização.",
+        ],
+      },
+      {
+        heading: "Quando avaliar o desempenho do site",
+        paragraphs: [
+          "As reportagens mencionam que o Google orienta aguardar o fim do rollout e pelo menos uma semana depois antes de analisar os dados, o que levaria a avaliação para depois de 16 de dezembro.",
+          "Há um detalhe a considerar: como o Google pré-anunciou um core update para dezembro, sem data definida, uma eventual oscilação nas próximas semanas pode ter mais de uma causa. Por isso, registre as datas de cada mudança antes de interpretar os números.",
+        ],
+      },
+      {
+        heading: "O que conferir no seu site",
+        paragraphs: [
+          "No Search Console, compare cliques e impressões das principais páginas com o período anterior, usando intervalos equivalentes. Veja também se há avisos de ações manuais ou problemas de segurança.",
+          "Revise o site com um olhar simples: páginas escritas para pessoas, informações reais sobre a empresa, sem texto repetido só para ocupar espaço e sem links comprados ou trocados em excesso. A documentação do Google sobre políticas de spam é a referência para esse tipo de conferência.",
+        ],
+      },
+      {
+        heading: "Se houver queda",
+        paragraphs: [
+          "Se, passado o período recomendado, houver queda relevante, compare as páginas afetadas com o que aparece nos primeiros resultados e corrija pontos que realmente violem as políticas. Não há prazo garantido para recuperação.",
+          "Se quiser apoio para revisar o site e a presença local, a Analisarty pode ajudar.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google December 2026 Spam Update Done",
+        url: "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+      },
+      {
+        name: "Search Engine Roundtable: Google December 2026 Spam Update",
+        url: "https://seroundtable.com/google-december-2026-spam-update-42709.html",
+      },
+      {
+        name: "PPC Land: Up to a week, up to two: Google's December spam update took 28 hours",
+        url: "https://ppc.land/up-to-a-week-up-to-two-googles-december-spam-update-took-28-hours/",
+      },
+    ],
+  },
+  {
     slug: "google-desligar-parceiros-de-reserva-perfil-empresa",
     title: "Google permite desligar parceiros de reserva no Perfil da Empresa: o que conferir no seu negócio",
     metaDescription:

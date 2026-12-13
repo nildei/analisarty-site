@@ -17,5 +17,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <CityLocationPage city={city} />;
+  return <CityLocationPage city={city} showMap />;
 }

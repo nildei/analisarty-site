@@ -29,7 +29,7 @@ const iconMap = {
   LayoutDashboard,
 };
 
-export function CityLocationPage({ city }: { city: CityDefinition }) {
+export function CityLocationPage({ city, showMap = false }: { city: CityDefinition; showMap?: boolean }) {
   const relatedPosts = blogPosts.filter((post) =>
     post.relatedServiceIds.some((id) => city.relatedServiceIds.includes(id)),
   );
@@ -164,6 +164,25 @@ export function CityLocationPage({ city }: { city: CityDefinition }) {
           </Reveal>
         </Container>
       </section>
+
+      {showMap && (
+        <section className="py-16 lg:py-20">
+          <Container className="max-w-3xl">
+            <SectionHeading eyebrow="Localização" title={`Onde estamos em ${city.name}`} />
+            <Reveal className="mt-8 overflow-hidden rounded-3xl border border-white/10">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d480333.40391943016!2d-44.4081007673044!3d-19.856671410807444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4c725f91c9a1641f%3A0x7a9f85facb9f9d84!2sAnalisarty%20Neg%C3%B3cios%20Online!5e0!3m2!1spt-BR!2sbr!4v1797123100377!5m2!1spt-BR!2sbr"
+                className="h-[350px] w-full sm:h-[450px]"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+                title="Localização da Analisarty Negócios Online no Google Maps"
+              />
+            </Reveal>
+          </Container>
+        </section>
+      )}
 
       <section className="py-16 lg:py-20">
         <Container>

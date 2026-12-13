@@ -55,7 +55,12 @@ export const metadata: Metadata = {
       process.env.GOOGLE_SITE_VERIFICATION,
       process.env.GOOGLE_SITE_VERIFICATION_BR,
     ].filter((code): code is string => Boolean(code));
-    return codes.length > 0 ? { google: codes } : undefined;
+    return {
+      ...(codes.length > 0 ? { google: codes } : {}),
+      other: {
+        "business-profile-verification": "VQFFIk4IPZvqPLIrWBElXGF3SGmRiFClyoXV3atwlPA",
+      },
+    };
   })(),
 };
 

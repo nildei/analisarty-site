@@ -26,6 +26,67 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "horarios-especiais-perfil-empresa-google-fim-de-ano",
+    title: "Horários especiais no Perfil da Empresa: como evitar horário errado no fim de ano",
+    metaDescription:
+      "O Google estaria permitindo descrever horários em texto no Perfil da Empresa. Veja o que foi noticiado e como revisar horários especiais antes dos feriados.",
+    excerpt:
+      "Segundo a cobertura da imprensa, o Perfil da Empresa pode gerar horários a partir de uma descrição em texto. Veja o que foi noticiado e o que conferir antes dos feriados.",
+    publishedAt: "2026-12-14",
+    keywords: ["horário especial google", "perfil da empresa no google", "horário de feriado", "google business profile", "seo local"],
+    relatedServiceIds: ["google-perfil", "seo-local"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com resumos publicados na imprensa especializada sobre o boletim de fim de ano do Google para pequenos negócios, ao atualizar os horários especiais (ou cadastrar o horário de funcionamento pela primeira vez), o Perfil da Empresa permite descrever os horários em texto e gerar a grade automaticamente.",
+          "O Search Engine Roundtable já havia relatado um teste parecido, com a mensagem \"Set your hours automatically\", que pedia para descrever o horário de funcionamento e dizia que o Google extrairia os dados. Não conseguimos abrir as páginas originais a partir do nosso ambiente, e não encontramos documentação oficial do Google descrevendo esse recurso, então a disponibilidade no Brasil não está confirmada. Confira no seu próprio painel.",
+        ],
+      },
+      {
+        heading: "O que a documentação do Google já diz sobre horários especiais",
+        paragraphs: [
+          "Segundo os resultados de busca para a página de ajuda do Google sobre horários especiais, cada conjunto de horário especial não pode passar de 24 horas, e, para que ele apareça no perfil, o horário normal precisa estar configurado como \"aberto com horário principal\".",
+          "A mesma ajuda cobre o cadastro manual e outros métodos, como planilha e cópia entre unidades. Já a página de ajuda sobre o Gemini informa que ele pode alterar a grade semanal ou definir horários especiais para feriados e eventos.",
+        ],
+      },
+      {
+        heading: "Por que isso importa agora",
+        paragraphs: [
+          "Natal, Ano-Novo e as semanas ao redor costumam mudar o funcionamento de muitos negócios: fechamento antecipado, plantão, recesso ou dias sem atendimento. Quem pesquisa a empresa no Google e no Maps tende a confiar no horário exibido na ficha.",
+          "Se o horário estiver errado, o cliente pode ir até um local fechado ou deixar de procurar a empresa por achar que ela não atende. Para negócios locais, isso é um problema simples de evitar.",
+        ],
+      },
+      {
+        heading: "Como revisar seus horários",
+        paragraphs: [
+          "Liste os dias de dezembro e do início de janeiro em que o funcionamento será diferente e cadastre cada um como horário especial, incluindo os dias fechados. Se usar a descrição em texto, escreva datas e horários de forma direta e confira a grade gerada antes de salvar, já que uma leitura automática pode errar.",
+          "Depois, pesquise o nome da empresa no celular e confira se o aviso de horário diferente aparece nas datas certas. Mantenha também o site, o WhatsApp e as redes sociais com o mesmo horário.",
+        ],
+      },
+      {
+        heading: "Próximo passo",
+        paragraphs: [
+          "Faça a revisão uma vez agora e outra após os feriados, voltando ao horário normal quando o período acabar. Se quiser apoio para organizar o Perfil da Empresa e manter as informações consistentes nos canais de atendimento, a Analisarty pode ajudar.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google Business Profiles Tests Set Your Hours Automatically",
+        url: "https://www.seroundtable.com/google-business-profiles-set-your-hours-automatically-42151.html",
+      },
+      {
+        name: "Ajuda do Perfil da Empresa no Google: como definir horários especiais",
+        url: "https://support.google.com/business/answer/6303076",
+      },
+      {
+        name: "Ajuda do Perfil da Empresa no Google: gerenciar o perfil com o app da Web do Gemini",
+        url: "https://support.google.com/business/answer/17142585",
+      },
+    ],
+  },
+  {
     slug: "google-spam-update-dezembro-2026-pequenas-empresas",
     title: "Spam update do Google de dezembro de 2026 terminou em um dia: o que a sua empresa deve conferir",
     metaDescription:

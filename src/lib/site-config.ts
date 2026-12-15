@@ -15,6 +15,8 @@ export const siteConfig = {
   tiktok: "https://www.tiktok.com/@analisarty_negocios",
   tiktokHandle: "@analisarty_negocios",
   googleMapsProfile: "https://www.google.com/maps/place/?q=place_id:ChIJH2ShyZFfckwRhJ2fy_qFn3o",
+  /** Opens Google's review composer directly, skipping the extra step of finding the profile first. */
+  googleReviewLink: "https://search.google.com/local/writereview?placeid=ChIJH2ShyZFfckwRhJ2fy_qFn3o",
   address: {
     street: "Rua Portugal, 11 C",
     neighborhood: "Glória",

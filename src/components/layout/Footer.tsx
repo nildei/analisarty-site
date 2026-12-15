@@ -56,14 +56,24 @@ export function Footer() {
               <Image src="/images/tiktok-icon.png" alt="" width={30} height={30} className="size-[30px] rounded-[8px]" />
             </a>
           </div>
-          <a
-            href={siteConfig.googleMapsProfile}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-4 inline-block text-sm text-blue-300 underline decoration-blue-300/30 underline-offset-2 hover:text-blue-200"
-          >
-            Ver avaliações no Google
-          </a>
+          <div className="mt-4 flex flex-col gap-1.5">
+            <a
+              href={siteConfig.googleMapsProfile}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-sm text-blue-300 underline decoration-blue-300/30 underline-offset-2 hover:text-blue-200"
+            >
+              Ver avaliações no Google
+            </a>
+            <a
+              href={siteConfig.googleReviewLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-sm text-blue-300 underline decoration-blue-300/30 underline-offset-2 hover:text-blue-200"
+            >
+              Deixar uma avaliação
+            </a>
+          </div>
           <address className="mt-4 text-sm not-italic leading-relaxed text-white/50">
             {siteConfig.address.street} - {siteConfig.address.neighborhood}
             <br />

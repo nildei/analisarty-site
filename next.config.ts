@@ -24,6 +24,20 @@ const nextConfig: NextConfig = {
       { source: "/automacao", destination: "/servicos/automacao", permanent: true },
       { source: "/criacao-de-sites", destination: "/servicos/sites", permanent: true },
       { source: "/sistemas-de-gestao", destination: "/servicos/sistemas", permanent: true },
+      // Legacy .vercel.app aliases kept from before the custom domain: redirect them to the
+      // canonical host so Google consolidates indexing there instead of splitting across domains.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "analisarty-negocios.vercel.app" }],
+        destination: "https://www.analisarty.com.br/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "analisarty-site.vercel.app" }],
+        destination: "https://www.analisarty.com.br/:path*",
+        permanent: true,
+      },
     ];
   },
 };

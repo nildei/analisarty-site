@@ -26,6 +26,65 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "facebook-messenger-opcao-chat-perfil-empresa-google",
+    title: "Facebook Messenger como opção de chat no Perfil da Empresa: o que conferir antes de ativar",
+    metaDescription:
+      "Segundo a imprensa especializada, o Perfil da Empresa no Google passou a aceitar o Messenger como canal de chat. Veja o que foi noticiado e o que revisar.",
+    excerpt:
+      "O Search Engine Roundtable noticiou que o Perfil da Empresa agora aceita o Facebook Messenger como opção de chat. Veja o que foi relatado e como decidir quais canais manter.",
+    publishedAt: "2026-12-17",
+    keywords: ["messenger perfil da empresa", "chat google business profile", "perfil da empresa no google", "atendimento por mensagem", "seo local"],
+    relatedServiceIds: ["google-perfil", "automacao"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com o Search Engine Roundtable, o Perfil da Empresa no Google passou a permitir que a empresa adicione o Facebook Messenger à ficha, junto das opções de chat que já existiam, como WhatsApp e mensagem de texto. A matéria foi publicada em meados de novembro de 2026.",
+          "Segundo resumos da edição de dezembro do Small Business Bulletin, boletim do próprio Google, a configuração é feita na aba de contato do perfil. Os mesmos resumos indicam que as opções de chat estão sendo liberadas em algumas regiões e podem variar de perfil para perfil.",
+          "Não conseguimos abrir as páginas originais a partir do nosso ambiente, então este texto se baseia nos resumos disponíveis. Não confirmamos se a opção já aparece para empresas no Brasil. Confira no seu próprio painel.",
+        ],
+      },
+      {
+        heading: "O que isso muda na prática",
+        paragraphs: [
+          "Para o cliente, o botão de mensagem na ficha passa a poder levar a mais de um aplicativo. Para a empresa, isso significa mais um canal de entrada de conversas, que precisa de alguém acompanhando.",
+          "Já tratamos aqui do botão de mensagem no Google Maps. O ponto em comum é o mesmo: abrir um canal só faz sentido se houver resposta dentro de um prazo razoável.",
+        ],
+      },
+      {
+        heading: "Um detalhe apontado na cobertura",
+        paragraphs: [
+          "Uma análise citada nos resultados que consultamos afirma que, se a empresa cadastrar WhatsApp e mensagem de texto ao mesmo tempo, o cliente veria apenas a opção de texto. Não conseguimos verificar isso na página de ajuda do Google, então trate como informação a confirmar.",
+          "Por isso, depois de cadastrar um canal, teste a ficha no celular como se fosse um cliente e veja qual botão realmente aparece e para onde ele leva.",
+        ],
+      },
+      {
+        heading: "Como decidir quais canais manter",
+        paragraphs: [
+          "Pense em onde a sua equipe já responde hoje. Se o atendimento acontece principalmente no WhatsApp, talvez não valha a pena abrir o Messenger apenas porque a opção existe. Se a página da empresa no Facebook já recebe muitas mensagens, incluir o canal pode fazer sentido.",
+          "Evite manter canais que ninguém monitora. Um contato sem resposta passa uma impressão pior do que a ausência do canal.",
+        ],
+      },
+      {
+        heading: "Checklist antes de ativar",
+        paragraphs: [
+          "Defina quem responde e em quais horários, e informe esse horário também na mensagem de saudação ou de ausência do aplicativo escolhido. Confira se telefone, horário de funcionamento e endereço do perfil estão corretos e iguais aos do site.",
+          "Teste o fluxo completo uma vez e repita depois de alguns dias, já que a disponibilidade pode mudar. Se quiser apoio para organizar o Perfil da Empresa e o atendimento por mensagem, a Analisarty pode ajudar.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google Business Profiles Now Lets You Add Facebook Messenger Number",
+        url: "https://seroundtable.com/google-business-profiles-facebook-messenger-42549.html",
+      },
+      {
+        name: "Search Engine Roundtable: Google Expands Business Messaging To Google Maps On iOS & Android",
+        url: "https://seroundtable.com/google-maps-messaging-android-ios-42472.html",
+      },
+    ],
+  },
+  {
     slug: "horarios-especiais-perfil-empresa-google-fim-de-ano",
     title: "Horários especiais no Perfil da Empresa: como evitar horário errado no fim de ano",
     metaDescription:

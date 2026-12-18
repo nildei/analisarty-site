@@ -26,6 +26,68 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "core-update-dezembro-2026-em-andamento-o-que-acompanhar",
+    title: "Core update de dezembro de 2026 está em andamento: o que acompanhar no seu site",
+    metaDescription:
+      "O Google confirmou em 16 de dezembro o core update de dezembro de 2026, que consta como iniciado em 2 de dezembro. Veja o que foi noticiado e como acompanhar.",
+    excerpt:
+      "Segundo a imprensa especializada, o core update de dezembro de 2026 começou em 2 de dezembro e só foi anunciado em 16 de dezembro. Veja como acompanhar sem decisões precipitadas.",
+    publishedAt: "2026-12-18",
+    keywords: ["core update dezembro 2026", "atualização do google", "seo para pequenas empresas", "search console", "queda de tráfego"],
+    relatedServiceIds: ["seo-local", "sites"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com os resultados que consultamos, a Search Status Dashboard do Google lista o core update de dezembro de 2026 com início em 2 de dezembro, e o Google comunicou o lançamento oficialmente apenas em 16 de dezembro. O PPC Land destacou essa diferença no título de uma reportagem, ao dizer que o Google começou a atualização 14 dias antes de avisar.",
+          "Os mesmos resumos indicam que a atualização vale para todos os locais e idiomas em que a busca do Google está disponível. Não conseguimos abrir as páginas originais a partir do nosso ambiente, então este texto se baseia nos resumos disponíveis. Confira os detalhes nas fontes ao final.",
+        ],
+      },
+      {
+        heading: "Quanto tempo deve durar",
+        paragraphs: [
+          "Segundo os resumos, o Google estimou que o lançamento pode levar até três semanas. Há leituras diferentes sobre o fim: a dashboard sugere conclusão por volta de 23 de dezembro, enquanto o PPC Land observa que a redação do aviso permitiria um prazo maior, até o fim do mês.",
+          "Como as estimativas divergem, a data de conclusão só estará clara quando o Google marcar o rollout como encerrado na dashboard.",
+        ],
+      },
+      {
+        heading: "Esta atualização se soma a outras mudanças recentes",
+        paragraphs: [
+          "Já tratamos aqui do pré-anúncio feito em 24 de novembro e do spam update de 8 e 9 de dezembro. Ou seja, o período tem mais de uma mudança acontecendo ao mesmo tempo, o que torna difícil atribuir uma oscilação de tráfego a uma causa única.",
+          "A imprensa especializada também relata conversa e volatilidade nas ferramentas de monitoramento após 11 de dezembro. Variações em ferramentas de terceiros não indicam, por si só, o que aconteceu com o seu site.",
+        ],
+      },
+      {
+        heading: "O que fazer enquanto o rollout acontece",
+        paragraphs: [
+          "Evite reformular o site ou trocar a estratégia agora. Os números ainda estão em movimento, e qualquer conclusão tirada nesta fase pode estar errada.",
+          "Anote no Search Console, com data, as principais métricas: cliques, impressões e páginas mais acessadas. Registre também quando o Google marcou o fim do lançamento, para comparar períodos equivalentes depois.",
+        ],
+      },
+      {
+        heading: "Depois do fim do lançamento",
+        paragraphs: [
+          "A orientação do Google para core updates anteriores é esperar pelo menos uma semana após a conclusão antes de comparar o desempenho. Se houver queda relevante, compare as páginas afetadas com o que aparece nos primeiros resultados e melhore o conteúdo onde ele for menos claro ou completo. Não há prazo garantido para recuperação.",
+          "Para negócios locais, confira também se o Perfil da Empresa no Google está atualizado e coerente com o site. Se quiser apoio para revisar o site e a presença local, a Analisarty pode ajudar.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google December 2026 Core Update",
+        url: "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+      },
+      {
+        name: "Search Engine Journal: Google December 2026 Core Update Rollout",
+        url: "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+      },
+      {
+        name: "PPC Land: Google started its December core update 14 days before saying so",
+        url: "https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/",
+      },
+    ],
+  },
+  {
     slug: "facebook-messenger-opcao-chat-perfil-empresa-google",
     title: "Facebook Messenger como opção de chat no Perfil da Empresa: o que conferir antes de ativar",
     metaDescription:

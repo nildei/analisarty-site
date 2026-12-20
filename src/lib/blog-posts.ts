@@ -26,6 +26,68 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "core-update-dezembro-2026-concluido-quando-avaliar",
+    title: "Core update de dezembro de 2026 foi concluído: quando e como avaliar o impacto no seu site",
+    metaDescription:
+      "Segundo a Search Status Dashboard, o core update de dezembro de 2026 terminou em 18 de dezembro. Veja quando comparar os dados e como evitar conclusões precipitadas.",
+    excerpt:
+      "O Google marcou o core update de dezembro de 2026 como concluído em 18 de dezembro. Veja o que foi noticiado e como avaliar o desempenho do site com calma.",
+    publishedAt: "2026-12-20",
+    keywords: ["core update dezembro 2026 concluído", "atualização do google", "search console", "queda de tráfego", "seo para pequenas empresas"],
+    relatedServiceIds: ["seo-local", "sites"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com os resultados que consultamos, o Google atualizou o registro da Search Status Dashboard para informar que o core update de dezembro de 2026 foi concluído em 18 de dezembro, às 5h09 no horário da costa leste dos Estados Unidos. O Search Engine Roundtable e o Search Engine Journal publicaram reportagens sobre a conclusão.",
+          "A cobertura indica que o lançamento durou cerca de 16 dias, contados a partir de 2 de dezembro, data que consta na dashboard, embora o Google só tenha registrado o início em 16 de dezembro. Não conseguimos abrir as páginas originais a partir do nosso ambiente, então este texto se baseia nos resumos disponíveis. Confira os detalhes nas fontes ao final.",
+        ],
+      },
+      {
+        heading: "O que isso muda em relação às estimativas anteriores",
+        paragraphs: [
+          "Quando a atualização foi anunciada, as estimativas de término divergiam: uma apontava até 23 de dezembro e outra permitia chegar a 30 de dezembro. Com a conclusão registrada em 18 de dezembro, essas previsões ficam superadas.",
+          "Já tratamos aqui do início do rollout. Agora a dúvida deixa de ser quando termina e passa a ser quando faz sentido olhar os números.",
+        ],
+      },
+      {
+        heading: "Quando comparar o desempenho",
+        paragraphs: [
+          "A orientação do Google para core updates anteriores é esperar pelo menos uma semana após o fim do lançamento antes de comparar o desempenho. Seguindo essa lógica, uma análise mais segura seria feita depois de 25 de dezembro.",
+          "Há ainda um cuidado: o spam update de 8 e 9 de dezembro e o próprio período de festas, que costuma alterar a demanda em muitos setores, também influenciam as curvas. Por isso, evite atribuir qualquer variação a uma única causa.",
+        ],
+      },
+      {
+        heading: "Como fazer a comparação no Search Console",
+        paragraphs: [
+          "Compare cliques e impressões de um período posterior ao fim do rollout com um período anterior de mesma duração e, se possível, também com o mesmo período do ano passado, para considerar a sazonalidade. Olhe as páginas e as buscas individualmente, e não só o total do site.",
+          "Anote o que encontrar, com datas. Se a variação for pequena, é comum que não exija nenhuma ação.",
+        ],
+      },
+      {
+        heading: "Se houve queda relevante",
+        paragraphs: [
+          "Se, depois do período recomendado, houver queda relevante, compare as páginas afetadas com o que aparece nos primeiros resultados e melhore o conteúdo onde ele for menos claro, completo ou atualizado. Evite mudanças drásticas ou o uso de táticas de atalho. Não há prazo garantido para recuperação.",
+          "Para negócios locais, confira também se o Perfil da Empresa no Google está atualizado e coerente com o site. Se quiser apoio para revisar o site e a presença local, a Analisarty pode ajudar.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google December 2026 Core Update Done",
+        url: "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
+      },
+      {
+        name: "Search Engine Journal: Google December 2026 Core Update Complete",
+        url: "https://searchenginejournal.com/google-december-2026-core-update-complete/602140",
+      },
+      {
+        name: "Google Search Status Dashboard: December 2026 core update",
+        url: "https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv?app=wp",
+      },
+    ],
+  },
+  {
     slug: "core-update-dezembro-2026-em-andamento-o-que-acompanhar",
     title: "Core update de dezembro de 2026 está em andamento: o que acompanhar no seu site",
     metaDescription:

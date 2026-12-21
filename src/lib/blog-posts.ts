@@ -26,6 +26,72 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-anuncios-ai-overviews-modo-ia-brasil",
+    title: "Anúncios nas respostas de IA do Google chegam ao Brasil: o que revisar nas suas campanhas",
+    metaDescription:
+      "O Google passou a exibir anúncios em AI Overviews e no Modo IA no Brasil em 16 de dezembro de 2026. Veja o que foi noticiado e o que revisar nas campanhas.",
+    excerpt:
+      "Segundo a imprensa especializada, o Google começou a exibir anúncios nas respostas de IA da busca no Brasil. Veja o que foi noticiado e como revisar suas campanhas com calma.",
+    publishedAt: "2026-12-21",
+    keywords: ["anúncios modo ia google", "ai overviews anúncios brasil", "google ads", "tráfego pago", "anúncios pequenas empresas"],
+    relatedServiceIds: ["trafego-pago", "landing-pages"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com o Search Engine Roundtable e o PPC Land, o Google começou a exibir anúncios dentro dos AI Overviews e do Modo IA para usuários do Brasil e do México em 16 de dezembro de 2026. Segundo as reportagens, o anúncio foi feito por Dan Taylor, vice-presidente de anúncios globais do Google, em uma publicação na rede X.",
+          "As reportagens lembram que, em outubro, o Google havia dito que ampliaria o formato para novos mercados no quarto trimestre de 2026, entre eles Brasil, México e Reino Unido. O Olhar Digital também noticiou a chegada do formato ao Brasil. Não conseguimos abrir as páginas originais a partir do nosso ambiente, então este texto se baseia nos resumos disponíveis. Confira os detalhes nas fontes ao final.",
+        ],
+      },
+      {
+        heading: "O que muda para quem já anuncia",
+        paragraphs: [
+          "Segundo a página de ajuda do Google sobre anúncios em experiências com IA na busca, campanhas de Pesquisa, Shopping e Performance Max já existentes podem ser elegíveis a aparecer nesses espaços automaticamente, sem uma configuração nova. A mesma página indica que recursos de segmentação com IA, como o AI Max para campanhas de Pesquisa e a correspondência ampla, também entram nessa elegibilidade.",
+          "O PPC Land relata ainda que não é possível direcionar anúncios exclusivamente para os AI Overviews ou o Modo IA, nem desativar esse espaço separadamente da Pesquisa. Controles que já existem, como palavras-chave negativas e exclusões de marca, continuam valendo, segundo a reportagem.",
+        ],
+      },
+      {
+        heading: "O que ainda não está claro",
+        paragraphs: [
+          "O PPC Land observa que a documentação do Google não trazia regras específicas para Brasil e México e que não está claro se as mesmas exclusões de categorias sensíveis se aplicam aos dois países. Também há diferenças entre as reportagens sobre formatos e idiomas.",
+          "Como a maior parte dos detalhes vem de veículos que repercutem a publicação de Taylor, e não de uma página oficial do Google específica para este lançamento, trate os detalhes como informação a confirmar na sua própria conta do Google Ads.",
+        ],
+      },
+      {
+        heading: "O que revisar nas suas campanhas",
+        paragraphs: [
+          "Veja nos relatórios se há mudança em impressões, cliques e custo por contato nas próximas semanas, comparando períodos equivalentes e levando em conta que dezembro costuma ter sazonalidade própria. Anote a data de 16 de dezembro para ter uma referência.",
+          "Revise a lista de palavras-chave negativas, os textos dos anúncios e as exclusões de marca. Se usa correspondência ampla ou AI Max, confira os termos de pesquisa que estão gerando cliques e se eles têm relação real com o que a empresa oferece.",
+        ],
+      },
+      {
+        heading: "A página de destino continua sendo o ponto central",
+        paragraphs: [
+          "Independentemente de onde o anúncio apareça, quem clica precisa encontrar uma página clara, com a oferta descrita no anúncio e um canal de contato que funcione. Confirme preços, prazos e informações de contato e teste o fluxo no celular.",
+          "Se quiser apoio para revisar campanhas e páginas de destino, a Analisarty pode ajudar a organizar o tráfego pago e as landing pages sem promessas de resultado.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+        url: "https://seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+      },
+      {
+        name: "PPC Land: Google puts ads inside its AI search answers in Brazil and Mexico",
+        url: "https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/",
+      },
+      {
+        name: "Olhar Digital: Google levará anúncios para respostas de IA na Busca do Brasil",
+        url: "https://olhardigital.com.br/2026/12/17/pro/google-levara-anuncios-para-respostas-de-ia-na-busca-do-brasil/",
+      },
+      {
+        name: "Ajuda do Google Ads: sobre anúncios em experiências com IA na Pesquisa Google",
+        url: "https://support.google.com/google-ads/answer/16297775",
+      },
+    ],
+  },
+  {
     slug: "core-update-dezembro-2026-concluido-quando-avaliar",
     title: "Core update de dezembro de 2026 foi concluído: quando e como avaliar o impacto no seu site",
     metaDescription:

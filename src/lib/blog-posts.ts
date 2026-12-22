@@ -26,6 +26,64 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "perfil-empresa-novo-google-ate-30-dias-aparecer-busca",
+    title: "Perfil da Empresa novo no Google pode levar até 30 dias para aparecer de forma consistente",
+    metaDescription:
+      "Segundo o Search Engine Roundtable, o Google informa que perfis novos ou recém-verificados podem levar até 30 dias para aparecer de forma consistente. Veja o que fazer.",
+    excerpt:
+      "A documentação do Perfil da Empresa foi atualizada com um prazo de até 30 dias para perfis novos aparecerem de forma consistente na busca. Veja o que foi noticiado e como esperar com método.",
+    publishedAt: "2026-12-22",
+    keywords: ["perfil da empresa novo", "perfil verificado não aparece no google", "google business profile", "seo local", "busca local"],
+    relatedServiceIds: ["google-perfil", "seo-local"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com o Search Engine Roundtable, o Google atualizou a documentação do Perfil da Empresa para informar que um perfil novo, ou recém-verificado, pode levar até 30 dias para aparecer de forma consistente nos resultados de busca do Google. A reportagem foi publicada em dezembro de 2026.",
+          "Segundo os resumos que consultamos, a mesma atualização lembra que as equipes de suporte do Google não conseguem alterar manualmente a posição de um perfil. Não conseguimos abrir a página original a partir do nosso ambiente, então este texto se baseia nesses resumos. Confira o texto completo na fonte ao final.",
+        ],
+      },
+      {
+        heading: "O que esse prazo significa",
+        paragraphs: [
+          "O prazo é uma referência de até 30 dias, não uma garantia de que o perfil vai aparecer em uma data certa nem em determinada posição. Verificar o perfil também não garante, por si só, que a empresa apareça em todas as buscas.",
+          "Na prática, isso ajuda a evitar uma reação comum: achar que algo deu errado poucos dias depois de verificar o perfil e começar a mudar nome, categoria ou endereço em busca de uma solução.",
+        ],
+      },
+      {
+        heading: "Como o Google decide a posição",
+        paragraphs: [
+          "A página de ajuda do Google sobre como melhorar o posicionamento local explica que a ordem dos resultados depende principalmente de relevância, distância e destaque. Não existe forma de pagar ao Google para melhorar a posição na busca local orgânica.",
+          "Por isso, enquanto o prazo corre, o que está ao alcance da empresa é manter as informações completas e corretas: categoria principal, descrição dos serviços, horário, telefone, endereço, fotos reais e site.",
+        ],
+      },
+      {
+        heading: "O que fazer durante esse período",
+        paragraphs: [
+          "Anote a data de verificação e teste a busca de tempos em tempos, de preferência no celular e com o nome da empresa, e depois com uma busca por serviço e bairro. Registre o que aparece em cada teste, já que a exibição pode variar.",
+          "Evite mudanças frequentes e sem necessidade em nome, categoria e endereço, e não use informações que não correspondam à realidade da empresa. Mantenha o mesmo nome, endereço e telefone no site e nas redes sociais.",
+        ],
+      },
+      {
+        heading: "E se passar de 30 dias",
+        paragraphs: [
+          "Se o perfil continuar sem aparecer de forma consistente depois do prazo, revise se há avisos no gerenciador, se a verificação foi concluída e se as informações cumprem as diretrizes do Google. Se necessário, use os canais oficiais de suporte do Perfil da Empresa.",
+          "Se quiser apoio para configurar ou revisar o perfil da sua empresa, a Analisarty pode ajudar, sem promessa de posição nem de prazo.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: New Verified Listings May Take 30 Days To Show Consistently In Google Search",
+        url: "https://www.seroundtable.com/google-maps-listings-30-days-42780.html",
+      },
+      {
+        name: "Ajuda do Perfil da Empresa no Google: como melhorar seu posicionamento local",
+        url: "https://support.google.com/business/answer/7091",
+      },
+    ],
+  },
+  {
     slug: "google-anuncios-ai-overviews-modo-ia-brasil",
     title: "Anúncios nas respostas de IA do Google chegam ao Brasil: o que revisar nas suas campanhas",
     metaDescription:

@@ -26,6 +26,64 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "core-update-janeiro-2027-pre-anunciado-frescor-conteudo",
+    title: "Google pré-anuncia core update de janeiro de 2027, com foco em atualização de conteúdo: o que revisar no seu site",
+    metaDescription:
+      "O Google pré-anunciou um core update para janeiro de 2027, sem data de início. Veja o que foi noticiado e como manter o conteúdo do site atualizado sem pressa.",
+    excerpt:
+      "Segundo a imprensa especializada, o Google avisou em 16 de dezembro que um novo core update virá em janeiro de 2027, com foco em frescor para buscas longas e complexas. Veja o que revisar.",
+    publishedAt: "2026-12-25",
+    keywords: ["core update janeiro 2027", "atualização do google", "conteúdo atualizado", "seo para pequenas empresas", "search console"],
+    relatedServiceIds: ["seo-local", "sites"],
+    sections: [
+      {
+        heading: "O que foi noticiado",
+        paragraphs: [
+          "De acordo com o Search Engine Roundtable e o PPC Land, o Google pré-anunciou em 16 de dezembro de 2026, na Search Status Dashboard, um core update para janeiro de 2027. O título da reportagem do Search Engine Roundtable resume o foco: frescor e consultas mais longas e complexas.",
+          "Segundo os resumos que consultamos, a atualização vale para todos os locais e idiomas em que a busca do Google está disponível, e o Google não informou data de início nem duração. O PPC Land a descreve como o terceiro core update em três meses. Não conseguimos abrir as páginas originais a partir do nosso ambiente, então este texto se baseia nesses resumos. Confira os detalhes nas fontes ao final.",
+        ],
+      },
+      {
+        heading: "O que isso significa e o que não significa",
+        paragraphs: [
+          "Um pré-anúncio não é o início do lançamento. Até a data em que escrevemos, não há confirmação de que a atualização começou, e o Google costuma comunicar o início no dia em que ele acontece.",
+          "Também não há, até onde conseguimos verificar, uma lista do que será considerado desatualizado ou quais sites serão afetados. Por isso, evite interpretar o foco em frescor como uma regra para trocar datas ou reescrever páginas sem necessidade.",
+        ],
+      },
+      {
+        heading: "Frescor não é o mesmo que mudar a data da página",
+        paragraphs: [
+          "Para um negócio local, conteúdo atualizado significa que as informações refletem a realidade de hoje: serviços oferecidos, preços ou faixas de preço, horários, endereço, telefone e formas de contato. Uma página com informação antiga pode orientar mal o cliente, independentemente de qualquer atualização do Google.",
+          "Alterar a data de publicação sem mudar o conteúdo não melhora a página para quem lê, e não temos indicação de que ajude na busca.",
+        ],
+      },
+      {
+        heading: "Um roteiro simples para revisar o site",
+        paragraphs: [
+          "Liste as páginas principais, como página inicial, serviços e contato, e confira se cada informação está correta. Remova ou corrija promoções vencidas, serviços que a empresa não oferece mais e links quebrados.",
+          "Se algum tema que os clientes perguntam com frequência não está respondido no site, considere acrescentar uma explicação clara, escrita em linguagem simples. Consultas mais longas costumam ser perguntas completas, e páginas que respondem de forma direta tendem a ser mais úteis a quem pesquisa.",
+        ],
+      },
+      {
+        heading: "Como se organizar antes do lançamento",
+        paragraphs: [
+          "Registre no Search Console as principais métricas atuais, como cliques, impressões e páginas mais acessadas, para ter uma base de comparação. Com o recesso de fim de ano e a sazonalidade de janeiro, compare também com o mesmo período do ano anterior.",
+          "Quando o rollout começar, evite mudanças drásticas durante o lançamento. A orientação do Google para core updates anteriores é esperar o fim e pelo menos uma semana depois antes de comparar o desempenho, e não há prazo garantido para recuperação em caso de queda. Se quiser apoio para revisar o site e a presença local, a Analisarty pode ajudar.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: "Search Engine Roundtable: Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries",
+        url: "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+      },
+      {
+        name: "PPC Land: Google schedules a third core update in three months, this time on freshness",
+        url: "https://ppc.land/google-schedules-a-third-core-update-in-three-months-this-time-on-freshness/",
+      },
+    ],
+  },
+  {
     slug: "perfil-empresa-novo-google-ate-30-dias-aparecer-busca",
     title: "Perfil da Empresa novo no Google pode levar até 30 dias para aparecer de forma consistente",
     metaDescription:
